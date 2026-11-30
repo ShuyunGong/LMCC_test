@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "http": true,
+  "real_chrome_ui": true,
+  "js_exceptions": [],
+  "checked": [
+    "empty/overlength rejects",
+    "CSRF",
+    "blank default",
+    "token counting",
+    "draft save",
+    "thinking save",
+    "refresh restore",
+    "submit locks without calls",
+    "locked refresh",
+    "explicit new preserves old sessions"
+  ],
+  "validation_database": "verification/http/practice.sqlite3",
+  "user_practice_database_untouched": true
+}

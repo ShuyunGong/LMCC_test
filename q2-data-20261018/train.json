@@ -1,0 +1,402 @@
+[
+  {
+    "sequence": "(()())(())()",
+    "valid": "YES"
+  },
+  {
+    "sequence": ")))()()))(",
+    "valid": "NO"
+  },
+  {
+    "sequence": "())()(((((((",
+    "valid": "NO"
+  },
+  {
+    "sequence": ")()())",
+    "valid": "NO"
+  },
+  {
+    "sequence": "())(())(",
+    "valid": "NO"
+  },
+  {
+    "sequence": "()((())()())",
+    "valid": "YES"
+  },
+  {
+    "sequence": "(()(((()(",
+    "valid": "NO"
+  },
+  {
+    "sequence": "(())()(()())",
+    "valid": "YES"
+  },
+  {
+    "sequence": "(())))(()()(",
+    "valid": "NO"
+  },
+  {
+    "sequence": ")(()()",
+    "valid": "NO"
+  },
+  {
+    "sequence": "(((()((()(",
+    "valid": "NO"
+  },
+  {
+    "sequence": ")(",
+    "valid": "NO"
+  },
+  {
+    "sequence": "()))",
+    "valid": "NO"
+  },
+  {
+    "sequence": "()((",
+    "valid": "NO"
+  },
+  {
+    "sequence": "()()(()())",
+    "valid": "YES"
+  },
+  {
+    "sequence": "(())())(",
+    "valid": "NO"
+  },
+  {
+    "sequence": "())",
+    "valid": "NO"
+  },
+  {
+    "sequence": "((())(",
+    "valid": "NO"
+  },
+  {
+    "sequence": "(())()",
+    "valid": "YES"
+  },
+  {
+    "sequence": "()()()()()()",
+    "valid": "YES"
+  },
+  {
+    "sequence": "()((((()))))",
+    "valid": "YES"
+  },
+  {
+    "sequence": "(()((())))",
+    "valid": "YES"
+  },
+  {
+    "sequence": "(()()())",
+    "valid": "YES"
+  },
+  {
+    "sequence": "(((())))))((",
+    "valid": "NO"
+  },
+  {
+    "sequence": "()((()))",
+    "valid": "YES"
+  },
+  {
+    "sequence": "()(",
+    "valid": "NO"
+  },
+  {
+    "sequence": "()))((()(())",
+    "valid": "NO"
+  },
+  {
+    "sequence": "()((())())",
+    "valid": "YES"
+  },
+  {
+    "sequence": "()()()()",
+    "valid": "YES"
+  },
+  {
+    "sequence": "(()((())))()",
+    "valid": "YES"
+  },
+  {
+    "sequence": "))((())(",
+    "valid": "NO"
+  },
+  {
+    "sequence": "())()(",
+    "valid": "NO"
+  },
+  {
+    "sequence": "(()())((()))",
+    "valid": "YES"
+  },
+  {
+    "sequence": "(((()())))",
+    "valid": "YES"
+  },
+  {
+    "sequence": "(())(())",
+    "valid": "YES"
+  },
+  {
+    "sequence": "()(())",
+    "valid": "YES"
+  },
+  {
+    "sequence": "((()))",
+    "valid": "YES"
+  },
+  {
+    "sequence": ")()()((())",
+    "valid": "NO"
+  },
+  {
+    "sequence": "))(((()",
+    "valid": "NO"
+  },
+  {
+    "sequence": "(()())",
+    "valid": "YES"
+  },
+  {
+    "sequence": ")))(())(((",
+    "valid": "NO"
+  },
+  {
+    "sequence": "((((())())))",
+    "valid": "YES"
+  },
+  {
+    "sequence": "(())",
+    "valid": "YES"
+  },
+  {
+    "sequence": "()((())",
+    "valid": "NO"
+  },
+  {
+    "sequence": "()",
+    "valid": "YES"
+  },
+  {
+    "sequence": "((()(())))",
+    "valid": "YES"
+  },
+  {
+    "sequence": "))(()",
+    "valid": "NO"
+  },
+  {
+    "sequence": "())(",
+    "valid": "NO"
+  },
+  {
+    "sequence": "()()(())",
+    "valid": "YES"
+  },
+  {
+    "sequence": "()()()",
+    "valid": "YES"
+  },
+  {
+    "sequence": "(((())))()()",
+    "valid": "YES"
+  },
+  {
+    "sequence": "((((()))))",
+    "valid": "YES"
+  },
+  {
+    "sequence": ")(()((())))(",
+    "valid": "NO"
+  },
+  {
+    "sequence": "(()(()(())))",
+    "valid": "YES"
+  },
+  {
+    "sequence": "(()()(()))",
+    "valid": "YES"
+  },
+  {
+    "sequence": "(()())())()(",
+    "valid": "NO"
+  },
+  {
+    "sequence": ")(()()()",
+    "valid": "NO"
+  },
+  {
+    "sequence": "(()(()())())",
+    "valid": "YES"
+  },
+  {
+    "sequence": "((()))()",
+    "valid": "YES"
+  },
+  {
+    "sequence": "((()())())",
+    "valid": "YES"
+  },
+  {
+    "sequence": "((((()))((((",
+    "valid": "NO"
+  },
+  {
+    "sequence": "()))())()(((",
+    "valid": "NO"
+  },
+  {
+    "sequence": "(((()",
+    "valid": "NO"
+  },
+  {
+    "sequence": "()())()((())",
+    "valid": "NO"
+  },
+  {
+    "sequence": "()(((())))",
+    "valid": "YES"
+  },
+  {
+    "sequence": "((",
+    "valid": "NO"
+  },
+  {
+    "sequence": ")()(()()()",
+    "valid": "NO"
+  },
+  {
+    "sequence": "()())(()(",
+    "valid": "NO"
+  },
+  {
+    "sequence": "))",
+    "valid": "NO"
+  },
+  {
+    "sequence": "))(()()(",
+    "valid": "NO"
+  },
+  {
+    "sequence": "((()()))",
+    "valid": "YES"
+  },
+  {
+    "sequence": "())(((((",
+    "valid": "NO"
+  },
+  {
+    "sequence": "(((()())()))",
+    "valid": "YES"
+  },
+  {
+    "sequence": ")))(()(()(",
+    "valid": "NO"
+  },
+  {
+    "sequence": "(()())(())",
+    "valid": "YES"
+  },
+  {
+    "sequence": "(((())))",
+    "valid": "YES"
+  },
+  {
+    "sequence": "()())(",
+    "valid": "NO"
+  },
+  {
+    "sequence": "())))(((()()",
+    "valid": "NO"
+  },
+  {
+    "sequence": "(()()())()",
+    "valid": "YES"
+  },
+  {
+    "sequence": "()(()())()()",
+    "valid": "YES"
+  },
+  {
+    "sequence": "()()())()(",
+    "valid": "NO"
+  },
+  {
+    "sequence": ")(()",
+    "valid": "NO"
+  },
+  {
+    "sequence": "()(())()(())",
+    "valid": "YES"
+  },
+  {
+    "sequence": "((())(()))",
+    "valid": "YES"
+  },
+  {
+    "sequence": "(()())()",
+    "valid": "YES"
+  },
+  {
+    "sequence": "(()(()))",
+    "valid": "YES"
+  },
+  {
+    "sequence": ")()(()",
+    "valid": "NO"
+  },
+  {
+    "sequence": "(()(((()))))",
+    "valid": "YES"
+  },
+  {
+    "sequence": "()()()()()",
+    "valid": "YES"
+  },
+  {
+    "sequence": "))()()((",
+    "valid": "NO"
+  },
+  {
+    "sequence": ")((())(())",
+    "valid": "NO"
+  },
+  {
+    "sequence": "()()",
+    "valid": "YES"
+  },
+  {
+    "sequence": "()(())()()",
+    "valid": "YES"
+  },
+  {
+    "sequence": "(())((()))()",
+    "valid": "YES"
+  },
+  {
+    "sequence": ")(()())(()",
+    "valid": "NO"
+  },
+  {
+    "sequence": "()(()(((",
+    "valid": "NO"
+  },
+  {
+    "sequence": "())))()()((",
+    "valid": "NO"
+  },
+  {
+    "sequence": "((((()))))()",
+    "valid": "YES"
+  },
+  {
+    "sequence": "(((()())(((",
+    "valid": "NO"
+  },
+  {
+    "sequence": "(((((())))))",
+    "valid": "YES"
+  }
+]

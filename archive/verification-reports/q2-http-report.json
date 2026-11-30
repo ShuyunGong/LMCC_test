@@ -1,0 +1,108 @@
+{
+  "status": "passed",
+  "validation_session": "380bac81f76d4785a85c61c6b77d9b25",
+  "train_job": "fee7af58042f4738a1a7683f6b0be3c9",
+  "validation_only": true,
+  "q2_public_scores": {
+    "function": 0,
+    "model": 20,
+    "public_total": 20,
+    "hidden": null
+  },
+  "q1_real_calls_after_q2": 5,
+  "q1_job": "af54925ced604c559460e67580e14454",
+  "training": {
+    "optimizer_steps": 1,
+    "losses": [
+      0.06732954932340363
+    ],
+    "base_frozen": true,
+    "base_before_sha256": "a254efb321399e98d24b702c94514d82fbeb4018d2a9830211bcc39c40ae6374",
+    "base_after_sha256": "a254efb321399e98d24b702c94514d82fbeb4018d2a9830211bcc39c40ae6374",
+    "adapter_before_sha256": "f0fa7e746604953ca39bff74749f43491d67a8722b0a38df825b0841471bb7de",
+    "adapter_after_sha256": "031ad6723b368d567ae369db831c2a6f33319f268aed14b742e862fe13253716",
+    "trainable_parameters": 573440,
+    "train_seconds": 21.909,
+    "memory_mib": {
+      "working_set": 2660.28,
+      "peak_working_set": 4607.91
+    }
+  },
+  "total_seconds": 64.807,
+  "memory_mib": {
+    "working_set": 2712.56,
+    "peak_working_set": 4710.04
+  },
+  "training_model_released": true,
+  "adapter_reload_verified": true,
+  "locked_snapshot": {
+    "job_id": "fee7af58042f4738a1a7683f6b0be3c9",
+    "version": "d0ed0e5c5e5e126824d9813bb1bd7b2e2a0a3d99aeaa8c4817203b4ab3df091d",
+    "file_hashes": {
+      "train.jsonl": "b1192c17d8bdaad8b27fd67aa325d61e53c2d10b24dd63a267393f7e48f6eb63",
+      "submission.py": "c45ff065bec3e774ccdeb9e9b78366201a3e5a651252453a63de0acd3c959e8d",
+      "training_params.json": "eff4fa6f5e5fa8a004f17d010d42b4230df2374c6d55f3b5f714064bb899751c"
+    },
+    "params": {
+      "epochs": 1,
+      "learningRate": 0.0002,
+      "loraRank": 4,
+      "batchSize": 1,
+      "gradAccum": 4
+    },
+    "sample_count": 2,
+    "adapter_path": "E:\\LMCC\\campus-practice\\verification\\q2-http\\q2\\tasks\\fee7af58042f4738a1a7683f6b0be3c9\\adapter",
+    "adapter_sha256": "1330f4fd4dfabc52532729e6186742bf30a18acdd5d58f12692bb4f830df5a99",
+    "adapter_config_sha256": "e0f8c2aee25b99e1c1f69ed401cceec9d54d5bb4472103e1c00abc9df6d59eef",
+    "processed_sha256": "c5dbb98220c01398f1afa646aaac0bf71b973b926540f523a867017832757e9f",
+    "function_score": 0,
+    "model_score": 20,
+    "public_total": 20,
+    "hidden_score": null,
+    "configuration": {
+      "runtime_fingerprint": "b34328fa0cd9c68a928d086ba89f05fe580afab43604c35099c4662dac7acd3c",
+      "implementation_sha256": "af50d1f87de2f7fbee83c49d304cfba302aed99b5230348fe7ec57ade51ea38e",
+      "local_config": {
+        "version": 1,
+        "device": "cpu",
+        "dtype": "float32",
+        "attention": "eager",
+        "threads": 1,
+        "seed": 20261017,
+        "target_modules": [
+          "q_proj",
+          "v_proj"
+        ],
+        "lora_alpha": "2 * rank",
+        "lora_dropout": 0.0,
+        "optimizer": "AdamW",
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "eps": 1e-08,
+        "weight_decay": 0.0,
+        "scheduler": "constant",
+        "max_grad_norm": 1.0,
+        "shuffle_each_epoch": true,
+        "training_thinking": false,
+        "generation": {
+          "do_sample": false,
+          "num_beams": 1,
+          "max_new_tokens": 128
+        },
+        "loss": "assistant answer and EOS only; system/user/template/padding masked -100",
+        "function_timeout_seconds": 5,
+        "function_memory_mib": 512,
+        "note": "上述配置为本地实现选择，不是官方固定训练配置。CPU内存不等同官方8GiB显存配额。"
+      }
+    },
+    "review_token": "8ebd1f16504df67b41ef0b22a0d4be3124015b7a17b4d26dc7fdd1e9edadd8bc",
+    "submitted_at": "2026-10-17T12:29:39.571890+00:00",
+    "locked_adapter_path": "E:\\LMCC\\campus-practice\\verification\\q2-http\\q2\\submissions\\380bac81f76d4785a85c61c6b77d9b25\\adapter"
+  },
+  "raw_bytes_preserved": true,
+  "old_versions_rejected": true,
+  "lock_enforced": true,
+  "candidate_defaults_untouched_in_formal_records": true
+}

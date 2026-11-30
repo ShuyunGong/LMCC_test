@@ -1,0 +1,45 @@
+# Credentials: only the empty configuration example is versioned.
+.env
+.env.*
+!.env.example
+*.env
+key.env
+*.pem
+*.key
+
+# Downloaded model weights and trained adapters.
+/models/
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.part
+
+# Runtime state, workspaces, browser profiles, logs and caches.
+/records/
+/verification/
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.db
+*.log
+*.pid
+*.lock
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+node_modules/
+
+# Local publication tooling and agent planning state.
+/.local-tools/
+/.planning/
+/task_plan.md
+/findings.md
+/progress.md
+/.mode
+/.attestation*
+.DS_Store
+Thumbs.db

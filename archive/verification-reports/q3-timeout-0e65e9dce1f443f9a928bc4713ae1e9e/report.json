@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "directory": "E:\\LMCC\\campus-practice\\verification\\q3-timeout-0e65e9dce1f443f9a928bc4713ae1e9e",
+  "timeout_wall_seconds": 60.688,
+  "timeout": {
+    "exit_code": 137,
+    "stopped": "60秒超时或输出超限",
+    "output": "",
+    "output_truncated": false
+  },
+  "cancel": {
+    "exit_code": 137,
+    "stopped": "已锁定/到期",
+    "output": "",
+    "output_truncated": false
+  }
+}

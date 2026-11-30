@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "interrupted_session": "ef40ad351c72409cb7ff3e453ec1957c",
+  "interrupted_job": "e6f030937d1c4138b33c08a8985bef45",
+  "backend_pid": 60148,
+  "worker_pid": 13608,
+  "worker_exited_with_parent": true,
+  "partial_adapter_sha256": "0e62a4f809658c3f799dbd6a7a96ef4e18bb24c1a3bac7f8faeb593e224e1ef2",
+  "partial_preserved": true,
+  "completed_step_logged": true,
+  "no_false_model_score": true,
+  "locked_submission_preserved_after_process_restart": true
+}

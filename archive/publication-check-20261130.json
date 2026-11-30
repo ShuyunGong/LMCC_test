@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-30",
+  "purpose": "GitHub source preparation, not a new model experiment",
+  "unit_suite": {
+    "discovered": 53,
+    "passed": 51,
+    "skipped": 2,
+    "skips": [
+      "PyTorch/safetensors LoRA check: dependencies absent in current Python 3.14",
+      "Optional original Word comparison: not configured in suite"
+    ]
+  },
+  "separate_original_word_check": "passed with explicit LMCC_SOURCE_DOCX",
+  "windows_launchers": [
+    "start.cmd --help passed with LMCC_PYTHON",
+    "start-todomvc.cmd --help passed with LMCC_PYTHON"
+  ],
+  "python_ast": "all staged Python files parsed",
+  "secret_audit": {
+    "actual_original_api_key_matches": 0,
+    "credential_pattern_matches": 0,
+    "key_file_in_repository": false
+  },
+  "resource_hashes": "Q3 initial scaffold and tokenizer match original manifests",
+  "historical_records": "Q1 session exports compared to original SQLite read-only; exact for all retained fields",
+  "scope": "No fresh real-model inference, LoRA training or paid API request was performed for publication."
+}

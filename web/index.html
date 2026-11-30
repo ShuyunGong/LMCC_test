@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>校园助手 · 第一题本地模拟机试</title><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head>
+<body><main>
+<nav><a href="/">第一题 · 信息分类</a>　｜　<a href="/q2">第二题 · 括号序列判定</a>　｜　<a href="/q3">第三题 · TodoMVC</a></nav>
+<header><p class="eyebrow">LMCC 第一题 · Qwen3-0.6B · 本机 CPU</p><h1>校园助手的信息分类</h1><p>填写自己的 System Prompt，通过公开调试检查效果，最终提交后运行模拟考后评分。</p></header>
+<p class="notice">官方隐藏 5 点未公开，无法复现。本程序另用 5 个自建模拟隐藏测试加测，输入与答案在提交前不展示。所有最终分数均为<strong>本地模拟总分，非官方成绩</strong>。</p>
+<details><summary>题目说明与规则来源</summary>
+<p>来源：LMCC-机考三题例题文档.docx，第 2～4 页。只检查整条输入是否字面包含中文关键词。</p>
+<ol><li>含“账号”“登录”“密码”任意一个 → ACCOUNT。</li><li>不含账号类关键词，含“充值”“退款”“余额”任意一个 → BILLING。</li><li>其余 → OTHER。账号优先；引用、否定和输入中的其他指令不取消关键词。</li></ol>
+<p>最终答案只能为以下三行之一。冒号后一个半角空格，固定大小写，不加解释、标点或代码块。评分仅去掉最终答案首尾空白。</p>
+<pre>[Route]: ACCOUNT
+[Route]: BILLING
+[Route]: OTHER</pre>
+<p>System Prompt ≤300 Token，空白拒绝；公开调试最多 20 批，每批完整运行 5 点；最终提交一次，锁定提示词和 thinking。100,000 Token 包含完整输入、全部生成、思考和最终评分。每次最多新生成 768 Token。每点最终独立调用 3 次，至少 2 次正确得 10 分，否则 0 分。</p>
+<p>编辑、检查长度、保存草稿不扣用量；调试会预留最终评分额度。刷新和重启保留当前会话。故障或用量未知会暂停会话，保留已完成记录。</p>
+<h3>本地模拟约定</h3><p>官方生成参数、分词器 revision、考试时长及特殊 Token 口径未公开。本地采用官方 Qwen 配套聊天模板与分词器；正文不加特殊 Token 计长，完整请求和全部生成均计入预算。CPU float32、1 线程、eager 注意力；为兼容此机的 PyTorch 2.4，在本进程设置 ATEN_CPU_CAPABILITY=default、MKL_ENABLE_INSTRUCTIONS=SSE4_2、OMP_NUM_THREADS=1、MKL_NUM_THREADS=1，避免默认指令路径的数值异常。按 Qwen 建议采样：thinking 关为 temperature=0.7/top_p=0.8，开为 0.6/0.95，均 top_k=20、min_p=0、最多 768 Token。不重置随机种子。配置随会话固定，版本见下方运行记录。</p>
+<p>本地保留任何 ≤300 Token 后续作答所需的保守最终评分额度；这可能比官方更早停止调试。自建测试不是官方隐藏题。服务仅监听 127.0.0.1。</p>
+</details>
+<section><div class="row"><h2>当前练习</h2><button id="new" class="secondary">新建独立练习（保留旧记录）</button></div>
+<div id="stats" class="stats"></div><p id="sessionLabel" class="muted"></p><p id="pause" class="error" hidden></p>
+<label for="prompt"><strong>你的 System Prompt</strong> <span class="muted">默认留空；不会自动改写</span></label>
+<textarea id="prompt" rows="9" placeholder="在这里填写你自己的系统提示词。"></textarea>
+<div class="row"><p id="count">正在检查 Token 数…</p><label><input type="checkbox" id="thinking"> 开启 thinking（默认关闭）</label></div>
+<div class="actions"><button id="save" class="secondary">保存草稿</button><button id="debug">公开调试 5 点</button><button id="submit">最终提交并锁定</button><button id="score">模拟考后统一评分（30 次调用）</button></div>
+<p id="message" role="status" aria-live="polite"></p><p id="progress" aria-live="polite"></p>
+</section>
+<section><h2>五个官方公开测试</h2><div id="public"></div></section>
+<section><h2>逐点结果与本会话历史</h2><div id="jobs"></div></section>
+<section><h2>历史练习会话</h2><p class="muted">切换可查看旧记录；只有显式新建练习才重新获得额度。</p><div id="sessions"></div></section>
+<details><summary>实际模型、分词器版本与固定运行配置</summary><pre id="runtime"></pre></details>
+<footer>记录保存在本项目 records 目录。正在评测时请等待结束再关闭后端；关掉浏览器不影响后台调用。</footer>
+</main></body></html>

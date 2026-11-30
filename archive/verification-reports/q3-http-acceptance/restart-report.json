@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "session_id": "80cc9caa368f460983d774b926ab7eee",
+  "checked": [
+    "id",
+    "deadline",
+    "tokens",
+    "requests",
+    "locked",
+    "snapshot_hashes",
+    "result",
+    "preview_port"
+  ],
+  "grading": "complete"
+}

@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "browser": "isolated Chrome headless",
+  "javascript_exceptions": [],
+  "checks": [
+    "locked artifact and 4 real model rows render",
+    "default empty dataset and signature only",
+    "function tests independent of dataset",
+    "UTF-8 upload preserves CRLF bytes",
+    "unsaved actions disabled",
+    "edit/save/check/actual-clean-preview",
+    "refresh persists files",
+    "navigate both questions"
+  ],
+  "database": "verification/q2-http/q2/practice.sqlite3",
+  "formal_candidate_files_untouched": true
+}

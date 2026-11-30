@@ -1,0 +1,45 @@
+{
+  "records": 100,
+  "label_counts": {
+    "YES": 50,
+    "NO": 50
+  },
+  "length_counts": {
+    "2": 4,
+    "3": 2,
+    "4": 6,
+    "5": 2,
+    "6": 11,
+    "7": 2,
+    "8": 18,
+    "9": 2,
+    "10": 23,
+    "11": 2,
+    "12": 28
+  },
+  "unique_sequences": 100,
+  "public_model_test_overlap": 0,
+  "independent_label_check": "pair cancellation, all passed",
+  "raw_records_validation": "passed",
+  "processed_count": 100,
+  "bytes": 3828,
+  "parameters": {
+    "epochs": 8,
+    "learningRate": 0.0002,
+    "loraRank": 8,
+    "batchSize": 1,
+    "gradAccum": 8
+  },
+  "negative_categories": {
+    "equal_counts_but_bad_prefix": 28,
+    "prefix_safe_but_unclosed": 11,
+    "bad_prefix_and_unequal_counts": 11
+  },
+  "note": "Only file and data validation. No model training, grading, or final submission performed.",
+  "full_training_token_range": {
+    "min": 83,
+    "max": 88,
+    "limit": 512
+  },
+  "json_and_jsonl_identical": true
+}

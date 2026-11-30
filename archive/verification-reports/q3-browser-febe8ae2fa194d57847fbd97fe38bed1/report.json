@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "session_id": "71d31f106c4348b88c6a80d7d036f3f7",
+  "deadline": 1792250692.2628112,
+  "tokens": 0,
+  "requests": 0,
+  "public_score": 0,
+  "official_hidden_score": null,
+  "directory": "E:\\LMCC\\campus-practice\\verification\\q3-browser-febe8ae2fa194d57847fbd97fe38bed1",
+  "checked": [
+    "Q1/Q2 routes",
+    "CSRF",
+    "no editor or terminal",
+    "blank chat",
+    "new timed session",
+    "cross-origin preview",
+    "original add/trim/duplicate/toggle/status/clear/delete",
+    "initial no persistence",
+    "refresh retains exam",
+    "submit locks before automatic real-browser grading",
+    "locked messages rejected",
+    "5 points / 10 subscenarios",
+    "unknown hidden score"
+  ]
+}

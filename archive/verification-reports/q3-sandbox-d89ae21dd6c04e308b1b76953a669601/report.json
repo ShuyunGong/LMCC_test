@@ -1,0 +1,26 @@
+{
+  "normal": {
+    "exit_code": 0,
+    "stopped": "",
+    "output": "sandbox-ok\n/work\nreal-write\n",
+    "output_truncated": false
+  },
+  "protected": {
+    "exit_code": 1,
+    "stopped": "",
+    "output": "bash: line 1: SOURCE.md: Read-only file system\n",
+    "output_truncated": false
+  },
+  "outside": {
+    "exit_code": 1,
+    "stopped": "",
+    "output": "cat: /work/../../key.env: No such file or directory\ncat: /work/../other-session/index.html: No such file or directory\n",
+    "output_truncated": false
+  },
+  "network": {
+    "exit_code": 1,
+    "stopped": "",
+    "output": "bash: connect: Network is unreachable\nbash: line 1: /dev/tcp/1.1.1.1/80: Network is unreachable\n",
+    "output_truncated": false
+  }
+}

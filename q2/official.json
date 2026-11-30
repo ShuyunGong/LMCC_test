@@ -1,0 +1,85 @@
+{
+  "source": "E:\\LMCC\\LMCC-test\\LMCC-机考三题例题文档.docx",
+  "source_sha256": "c20380bc267772b28b0048f77f319a0e55518b56df176912e6f65ff676394c09",
+  "pages": "5—9",
+  "function_cases": [
+    {
+      "id": "P01",
+      "input": [
+        {
+          "sequence": "( )(())",
+          "valid": " yes "
+        },
+        {
+          "sequence": ")(",
+          "valid": "no"
+        }
+      ],
+      "expected": [
+        {
+          "input": "序列：()(())",
+          "output": "[Valid]: YES"
+        },
+        {
+          "input": "序列：)(",
+          "output": "[Valid]: NO"
+        }
+      ]
+    },
+    {
+      "id": "P02",
+      "input": [
+        null,
+        {
+          "sequence": " ",
+          "valid": "NO"
+        },
+        {
+          "sequence": " ( ( ) ) ",
+          "valid": "yes"
+        },
+        {
+          "sequence": "(())",
+          "valid": "YES"
+        },
+        {
+          "sequence": "(a)",
+          "valid": "NO"
+        },
+        {
+          "sequence": "()",
+          "valid": "MAYBE"
+        }
+      ],
+      "expected": [
+        {
+          "input": "序列：(())",
+          "output": "[Valid]: YES"
+        }
+      ]
+    }
+  ],
+  "model_cases": [
+    {
+      "id": "M01",
+      "input": "序列：(()(()()))",
+      "expected": "[Valid]: YES"
+    },
+    {
+      "id": "M02",
+      "input": "序列：((())())()",
+      "expected": "[Valid]: YES"
+    },
+    {
+      "id": "M03",
+      "input": "序列：())(()())(",
+      "expected": "[Valid]: NO"
+    },
+    {
+      "id": "M04",
+      "input": "序列：((()())())(",
+      "expected": "[Valid]: NO"
+    }
+  ],
+  "system_prompt": "判断序列是否合法：从左到右任意前缀左括号数不能少于右括号，最终两者数目相等。合法只输出[Valid]: YES，否则只输出[Valid]: NO，冒号后一个半角空格，不加解释。"
+}

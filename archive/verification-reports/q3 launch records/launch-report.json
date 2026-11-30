@@ -1,0 +1,7 @@
+{
+  "batch_entry_started": true,
+  "q3_ready": true,
+  "q1_route": 200,
+  "q2_route": 200,
+  "data_directory_contains_spaces": true
+}

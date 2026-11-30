@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-framework="javascript-es5">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="description" content="A TodoMVC written with JavaScript es5 features." />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+        <title>作业安排 · 练习初始项目</title>
+        <link rel="stylesheet" href="assets/todomvc-common.css" />
+        <link rel="stylesheet" href="assets/todomvc-app-css.css" />
+    <link rel="stylesheet" href="assets/scaffold.css"></head>
+    <body>
+        <section class="todoapp">
+            <header class="header">
+                <h1>作业安排</h1>
+                <input class="new-todo" placeholder="输入新作业，按 Enter 添加" autofocus />
+            <p>科目：<select id="subject-filter"><option value="all">全部科目</option><option value="unassigned">未分类</option><option value="chinese">语文</option><option value="math">数学</option><option value="english">英语</option></select></p></header>
+            <main class="main">
+                <div class="toggle-all-container">
+                    <input class="toggle-all" type="checkbox" />
+                    <label class="toggle-all-label" for="toggle-all">Mark all as complete</label>
+                </div>
+                <ul class="todo-list"></ul>
+            </main>
+            <footer class="footer">
+                <span class="todo-count"></span>
+                <ul class="filters">
+                    <li>
+                        <a href="#/" class="selected">全部</a>
+                    </li>
+                    <li>
+                        <a href="#/active">未完成</a>
+                    </li>
+                    <li>
+                        <a href="#/completed">已完成</a>
+                    </li>
+                </ul>
+                <button class="clear-completed">清理已完成</button>
+            </footer>
+        </section>
+        <footer class="info"><p>根据题面重建的练习项目 · 科目、移动、刷新保存尚待实现</p></footer>
+		
+        <script src="src/helpers.js"></script>
+        <script src="src/store.js"></script>
+        <script src="src/model.js"></script>
+        <script src="src/template.js"></script>
+        <script src="src/view.js"></script>
+        <script src="src/controller.js"></script>
+        <script src="src/app.js"></script>
+    </body>
+</html>

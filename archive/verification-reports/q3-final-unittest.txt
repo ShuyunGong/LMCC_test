@@ -1,0 +1,54 @@
+test_candidate_return_validated_never_replaced_or_label_fixed (test_q2.RuleTests.test_candidate_return_validated_never_replaced_or_label_fixed) ... ok
+test_exact_output_no_repair (test_q2.RuleTests.test_exact_output_no_repair) ... ok
+test_forbidden_public_sequences_normalize_raw_before_function (test_q2.RuleTests.test_forbidden_public_sequences_normalize_raw_before_function) ... ok
+test_format_types_whitespace_boundaries_and_wrong_label_preserved (test_q2.RuleTests.test_format_types_whitespace_boundaries_and_wrong_label_preserved) ... ok
+test_parameter_missing_extra_duplicate_nonobject (test_q2.RuleTests.test_parameter_missing_extra_duplicate_nonobject) ... ok
+test_parameter_types_ranges (test_q2.RuleTests.test_parameter_types_ranges) ... ok
+test_raw_json_lines_objects_required (test_q2.RuleTests.test_raw_json_lines_objects_required) ... ok
+test_source_code_policy_and_normal_builtins (test_q2.RuleTests.test_source_code_policy_and_normal_builtins) ... ok
+test_stable_dedup_conflicts_empty_function_result (test_q2.RuleTests.test_stable_dedup_conflicts_empty_function_result) ... ok
+test_isolated_function_and_normal_stdlibs (test_q2.RunnerTests.test_isolated_function_and_normal_stdlibs) ... ok
+test_timeout_output_and_illegal_operations (test_q2.RunnerTests.test_timeout_output_and_illegal_operations) ... ok
+test_two_official_points_whole_point_scoring (test_q2.RunnerTests.test_two_official_points_whole_point_scoring) ... ok
+test_actual_preview_hash_bytes_and_old_versions (test_q2.ServiceTests.test_actual_preview_hash_bytes_and_old_versions) ... ok
+test_blank_defaults_and_independent_limits (test_q2.ServiceTests.test_blank_defaults_and_independent_limits) ... ok
+test_contract_error_not_replaced (test_q2.ServiceTests.test_contract_error_not_replaced) ... ok
+test_lock_independent_new_and_interrupted_recovery (test_q2.ServiceTests.test_lock_independent_new_and_interrupted_recovery) ... ok
+test_wrong_label_not_corrected_by_platform (test_q2.ServiceTests.test_wrong_label_not_corrected_by_platform) ... ok
+test_input_mask_and_512_rejection (test_q2.TrainingPreparationTests.test_input_mask_and_512_rejection) ... ok
+test_lora_freeze_update_save_reload_padding (test_q2.TrainingPreparationTests.test_lora_freeze_update_save_reload_padding) ... ok
+test_bad_receipt_retained_and_pauses (test_q3.Q3Tests.test_bad_receipt_retained_and_pauses) ... ok
+test_coefficient (test_q3.Q3Tests.test_coefficient) ... ok
+test_deadline_and_budget_freeze (test_q3.Q3Tests.test_deadline_and_budget_freeze) ... ok
+test_failed_request_does_not_fake_zero (test_q3.Q3Tests.test_failed_request_does_not_fake_zero) ... ok
+test_field_mapping_and_redaction (test_q3.Q3Tests.test_field_mapping_and_redaction) ... ok
+test_four_request_loop_and_history (test_q3.Q3Tests.test_four_request_loop_and_history) ... ok
+test_grader_strict_rows_count_boundary (test_q3.Q3Tests.test_grader_strict_rows_count_boundary) ... ok
+test_paths (test_q3.Q3Tests.test_paths) ... ok
+test_public_scenarios_transcription (test_q3.Q3Tests.test_public_scenarios_transcription) ... ok
+test_reduced_output_and_request_limit (test_q3.Q3Tests.test_reduced_output_and_request_limit) ... ok
+test_restart_pending_pauses (test_q3.Q3Tests.test_restart_pending_pauses) ... ok
+test_restart_retains_usage_and_deadline (test_q3.Q3Tests.test_restart_retains_usage_and_deadline) ... ok
+test_submit_during_request_accounts_late_receipt_but_no_tool (test_q3.Q3Tests.test_submit_during_request_accounts_late_receipt_but_no_tool) ... ok
+test_submit_locks_and_new_isolated (test_q3.Q3Tests.test_submit_locks_and_new_isolated) ... ok
+test_two_subscenarios_all_or_nothing (test_q3.Q3Tests.test_two_subscenarios_all_or_nothing) ... ok
+test_usage_receipts (test_q3.Q3Tests.test_usage_receipts) ... ok
+test_exact_output_no_repairs (test_system.GradeTests.test_exact_output_no_repairs) ... ok
+test_keyword_priority_literal_negation_quotation (test_system.GradeTests.test_keyword_priority_literal_negation_quotation) ... ok
+test_majority_all_counts (test_system.GradeTests.test_majority_all_counts) ... ok
+test_thinking_and_truncation (test_system.GradeTests.test_thinking_and_truncation) ... ok
+test_batch_persistence_prompt_changes_no_reset (test_system.ServiceTests.test_batch_persistence_prompt_changes_no_reset) ... ok
+test_budget_batch_reserve_and_count_limit (test_system.ServiceTests.test_budget_batch_reserve_and_count_limit) ... ok
+test_empty_long_rejected_no_charge (test_system.ServiceTests.test_empty_long_rejected_no_charge) ... ok
+test_fault_preserves_completed_and_marks_unknown (test_system.ServiceTests.test_fault_preserves_completed_and_marks_unknown) ... ok
+test_fingerprint_change_protects_session (test_system.ServiceTests.test_fingerprint_change_protects_session) ... ok
+test_locks_scoring_no_retry_30_real_calls_in_double (test_system.ServiceTests.test_locks_scoring_no_retry_30_real_calls_in_double) ... ok
+test_new_is_explicit_old_retained_no_hidden_leak (test_system.ServiceTests.test_new_is_explicit_old_retained_no_hidden_leak) ... ok
+test_no_concurrent_operations (test_system.ServiceTests.test_no_concurrent_operations) ... ok
+test_official_public_table_matches_source (test_system.ServiceTests.test_official_public_table_matches_source) ... ok
+test_restart_inflight_pauses_no_fake_zero (test_system.ServiceTests.test_restart_inflight_pauses_no_fake_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 49 tests in 13.685s
+
+OK

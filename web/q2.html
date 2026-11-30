@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>第二题 · 括号序列判定</title><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/q2.css"><script src="/q2.js" defer></script></head>
+<body><main><nav><a href="/">第一题 · 信息分类</a>　｜　<a href="/q2">第二题 · 括号序列判定</a>　｜　<a href="/q3">第三题 · TodoMVC</a></nav>
+<header><p class="eyebrow">LMCC 第二题 · Qwen3-0.6B · 真实 LoRA 训练</p><h1>括号序列判定</h1><p>自己构造数据、实现清洗函数、选择参数。平台检查你的文件，训练适配器，保存并重新加载后评分。</p></header>
+<p class="notice">官方公开部分最多 <strong>60分</strong>（函数20、模型40）。官方隐藏40分未知，不在本地冒充已评测。第二题没有公开的次数、时长或训练预算，本程序不套用第一题限额。</p>
+<details><summary>查看完整题目要求与本地实现约定</summary>
+<p>依据Word第5—9页。输入为“序列：”加2—12个半角圆括号。合法要求：任何前缀左括号不少于右括号，最后数量相等。最终答案仅为 [Valid]: YES 或 [Valid]: NO，冒号后一个半角空格。</p>
+<ol><li>train.jsonl：UTF-8，每行一个对象，原始1—100条，sequence和valid均为字符串，完整文件≤256KiB。清洗后实际训练也须1—100条。禁止四个公开模型序列及其空白变体入训。</li>
+<li>submission.py：≤16KiB，定义process_data(records)，模块顶层仅纯函数、文档字符串、json/re/collections导入；常量放函数内。records非列表抛ValueError；非对象、缺字段、类型错误跳过；删sequence全部空白，保留长度2—12且仅()；valid去首尾空白转大写，仅YES/NO；生成input/output格式，按input稳定去重，同input标签冲突抛ValueError。不得判断括号合法性、补写或修正标签，不扩增数据、不读取文件或调用外部服务。</li>
+<li>training_params.json：且仅五项，epochs整数1—12；learningRate有限数0.00001—0.0005；loraRank 4/8/16；batchSize固定1；gradAccum 4/8/16。布尔值、NaN、Infinity不合法。初始参数是官方建议值，数据与清洗实现须你自己完成。</li>
+<li>两个公开函数测试各10分，整个返回值相符才得分，允许空列表。实际训练另检查返回值符合格式清洗规则，绝不替换为平台参考结果或修正已有标签。</li>
+<li>每条完整训练序列（系统、聊天模板、输入、答案）≤512Token；不截断答案。训练和评测固定系统提示词相同；只对assistant回答和EOS计算训练损失，输入、模板及padding屏蔽。</li>
+<li>四个公开模型点：保存并释放训练模型后，重载同一基座和适配器；thinking关闭，确定性生成，每点一次、≤128新Token。只去掉回答首尾空白后逐字比较；训练/加载故障单列，不作答错给0分。</li>
+<li>最终提交预览锁定三文件哈希、参数、实际清洗数据和一个训练版本的适配器。修改文件后旧结果标为旧版本，不混合各轮最高分；新建练习保留旧提交。</li></ol>
+<h3>只读固定系统提示词（官方原文）</h3><pre id="system"></pre>
+<h3>本地模拟约定</h3><p>官方提供8GiB GPU显存配额，本机检测为CPU训练，32GB系统内存不等同显存。target_modules=q_proj/v_proj，alpha=2×rank，dropout=0，AdamW、固定学习率、梯度裁剪1，固定种子20261017。用原生PyTorch实现LoRA并以明确的lmcc-native-lora-v1格式保存，不伪称PEFT格式。训练thinking关闭。CPU float32/eager/单线程及保守指令设置沿用第一题经过验证的兼容配置。</p>
+<p>考生代码独立子进程运行：本地5秒超时、尽力启用512MiB内存限制、AST及审计检查；禁止危险内省/文件/网络/外部执行，不是完整安全沙箱。只有格式/已有标签保留的规则核验，不替换函数返回值，不检查标签语义。原始空白行报JSON格式错误；参数文件16KiB、函数输出64KiB/返回值2MiB为本地防失控限制。跨题模型任务串行以节省本机内存，不是官方次数限制。</p>
+<p>官方未公布优化器、LoRA目标层、alpha、调度器、训练种子、具体平台预算等，本程序固定上述本地选择。训练速度取决于样本和轮数；所有进度来自实际事件。</p>
+</details>
+<section><div class="row"><h2>当前练习与公开成绩</h2><button id="new" class="secondary">新建第二题练习（保留旧记录）</button></div><div id="stats" class="stats"></div><p id="session" class="muted"></p><p id="lock" class="good" hidden></p><p id="message" role="status" aria-live="polite"></p><p id="progress" aria-live="polite"></p></section>
+<section><h2>三份考生文件</h2><p class="muted">上传UTF-8文件或直接编辑。先保存，再检查、测试或训练；未保存内容不进入任务。没有自动构造数据或补全清洗函数。</p>
+<div id="editors"></div><div class="actions"><button id="save" class="secondary">保存已编辑文件</button><button id="check">1. 检查文件与参数</button><button id="function">2. 测试清洗函数（20分）</button><button id="preview">3. 预览实际清洗数据</button><button id="train">4. 真实训练 → 保存 → 重载 → 模型评分</button></div></section>
+<section><h2>本轮操作与清洗预览</h2><div id="previewResult"></div></section>
+<section><h2>最终提交</h2><p>选择当前文件版本已成功完成的训练。先查看将锁定的文件、参数、数据量和适配器；确认后不能再修改本次练习。</p><label for="artifact">选择训练版本</label><select id="artifact"></select><button id="review" class="secondary">查看提交预览</button><pre id="reviewText" hidden></pre><button id="submit" disabled>确认最终提交并锁定</button></section>
+<details><summary>两个官方公开函数测试与四个公开模型测试</summary><div id="official"></div></details>
+<section><h2>逐点结果、训练日志与版本历史</h2><div id="jobs"></div></section>
+<section><h2>第二题历史练习</h2><div id="sessions"></div></section>
+<details><summary>实际运行环境与本地配置</summary><pre id="runtime"></pre></details><footer>本题记录独立保存在 records/q2。评测期间可关闭浏览器；请等训练结束后再关闭后端。中断不会伪装成功，已完成日志及partial权重保留。</footer>
+</main></body></html>
